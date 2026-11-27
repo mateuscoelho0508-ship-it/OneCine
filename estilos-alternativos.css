@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap');
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f1ed; color: #252b31; font-family: 'Roboto Slab', Georgia, serif; line-height: 1.7; background-image: url('imagens/fundo-cinema.png'); background-repeat: no-repeat; background-position: center top; background-attachment: fixed; }
+.cabecalho { text-align: center; padding: 22px 5% 0; background: rgba(255,255,255,.97); border-bottom: 2px solid #b58b45; }
+.marca { color: #263c45; text-decoration: none; font-size: 2rem; font-weight: bold; letter-spacing: 4px; }
+.marca span, h2, .etiqueta, .categoria, .glossario dt { color: #9a6821; }
+.slogan, p { color: #4c5358; }
+.menu { padding: 13px; background: linear-gradient(90deg,#263c45,#526b70,#263c45); }
+.menu a { color: white; text-decoration: none; margin: 0 13px; font-weight: bold; }
+.menu a:visited { color: #f0d7a7; }
+.menu a:hover { color: #ffe0a0; text-decoration: underline; }
+.menu a:focus { outline: 2px solid #ffe0a0; }
+.menu a:active { color: #ffb0a0; }
+main { width: 90%; max-width: 1100px; margin: auto; }
+h1,h2,h3 { line-height: 1.2; }
+.destaque { margin: 28px 0 45px; min-height: 340px; padding: 48px 6%; background: linear-gradient(110deg,#ffffff,#e8e3dc); }
+.botao { display: inline-block; padding: 10px 19px; background: #b58b45; color: white; text-decoration: none; }
+.secao,.ficha,.cabecalho-pagina { margin: 30px 0; padding: 25px; background: rgba(255,255,255,.96); border: 1px solid #d4c8b4; }
+.cartao { display: inline-block; vertical-align: top; width: 31.3%; margin: 0 1% 18px; background: white; border: 1px solid #d4c8b4; }
+.cartao img { width: 100%; height: 190px; object-fit: cover; }
+.cartao-conteudo { padding: 15px; }
+.ficha { overflow: auto; }
+.ficha img { float: left; width: 32%; height: 230px; object-fit: cover; margin: 0 24px 12px 0; }
+table { width: 100%; margin: 18px 0 30px; border-collapse: collapse; background: white; color: #252b31; }
+th,td { border: 1px solid #8a8a8a; padding: 10px; vertical-align: middle; }
+th { background: #31434a; color: white; }
+tr:nth-child(even) { background: #e5e8e6; }
+tr:nth-child(odd) { background: #fff; }
+.separada { border-collapse: separate; border-spacing: 4px; }
+.imagem-sobre { display: block; width: 70%; height: 260px; object-fit: cover; margin: 22px auto; }
+.glossario dd { margin-left: 20px; }
+.voltar { text-align: right; }
+footer { margin-top: 45px; padding: 22px; text-align: center; background: #26343b; color: white; }
+footer p { color: #e2e2e2; }
+@media screen and (max-width:700px) { .menu a { display:inline-block; margin:5px 8px; } .cartao { width:98%; } .ficha img { float:none; width:100%; margin:0 0 15px; } table { font-size:.82rem; } }
